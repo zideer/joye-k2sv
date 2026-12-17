@@ -166,7 +166,7 @@ export const charactersPage = {
 
         <section class="clover-rules" aria-labelledby="class-rules-title">
           <div class="clover-rules__visual">
-            <img src="${asset('images/placeholder.svg')}" alt="夏日傍晚的小院天井：青石板上摆着竹凳，葡萄架的影子斜斜落下，井口边放着一只木桶" width="1024" height="768" loading="lazy" />
+            <img src="${asset('images/scenes/waipo-yard.webp')}" alt="夏日傍晚的小院天井：青石板上摆着竹凳，葡萄架的影子斜斜落下，井口边放着一只木桶" width="1024" height="768" loading="lazy" />
             <span class="clover-rules__stamp">${icon('clover')} 中一班</span>
           </div>
           <div class="clover-rules__content">

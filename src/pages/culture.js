@@ -11,7 +11,7 @@ const crafts = [
     id: 'xiaoshu',
     kicker: '小暑',
     title: '一席晒过的书，一锅绿豆汤',
-    image: placeholder,
+    image: 'images/stories/02.webp',
     alt: '小暑的午后阳台，竹席上摊着一排旧书，佳宜蹲在书中间翻一本掉了封面的旧童话，奶奶在旁边抖开一床被子',
     stories: [2],
     lead: '小暑不是一天的热，是热刚开了个头。“小暑大暑，上蒸上煮。”奶奶一边说，一边把柜子里的书一本一本抱到阳台上。',
@@ -28,7 +28,7 @@ const crafts = [
     id: 'dashu',
     kicker: '大暑',
     title: '一口井，一个等了一下午的西瓜',
-    image: placeholder,
+    image: 'images/stories/07.webp',
     alt: '夏日午后的小院天井，石头井口边挂着网兜，里面是一个西瓜，青石板上光斑晃动，葡萄架的影子斜斜落下',
     stories: [7],
     lead: '大暑那天，太阳不是挂在天上，是压在天上。外婆说，躲到凉的里面去。凉的里面，是一口井。',
@@ -45,7 +45,7 @@ const crafts = [
     id: 'liqiu',
     kicker: '立秋',
     title: '啃秋，和爷爷的牛皮纸本子',
-    image: placeholder,
+    image: 'images/stories/11.webp',
     alt: '夏末阳台的小桌上摊着一个牛皮纸封面的旧本子，一支钢笔，旁边放着一牙西瓜和一页撕下的日历',
     stories: [11],
     lead: '立秋这天，爷爷一早就把日历翻了一页。“秋天站起来了。”他说，“不过你别急着找凉快，秋老虎还在后头。”',
@@ -62,7 +62,7 @@ const crafts = [
     id: 'qixi',
     kicker: '七夕',
     title: '两根竹竿，一串葡萄，一个心愿',
-    image: placeholder,
+    image: 'images/stories/19.webp',
     alt: '夏夜阳台，两根竹竿搭成的小葡萄架，挂着一串紫葡萄，佳宜坐在小板凳上闭眼许愿，奶奶在旁摇蒲扇',
     stories: [19],
     lead: '七夕那天，奶奶一早就说：“今天晚上，你耳朵要竖起来。”因为那天晚上，牛郎和织女要在天上说话。',
@@ -120,7 +120,7 @@ const solarSection = () => {
     <section class="section spring-feature" id="solar">
       <div class="spring-feature__grid">
         <figure class="spring-feature__image">
-          <img src="${asset(placeholder)}" alt="夏末的阳台小桌上，一个牛皮纸封面的旧本子摊开着，旁边是一支钢笔、一页撕下的日历和一牙西瓜" width="1024" height="768" loading="lazy" />
+          <img src="${asset('images/stories/11.webp')}" alt="夏末的阳台小桌上，一个牛皮纸封面的旧本子摊开着，旁边是一支钢笔、一页撕下的日历和一牙西瓜" width="1024" height="768" loading="lazy" />
           <figcaption>${icon('sun')} 爷爷的节气小本子</figcaption>
         </figure>
         <div class="spring-feature__copy">
@@ -180,7 +180,7 @@ export const culturePage = {
             <a class="button button--primary" href="#/stories/7">从井里的西瓜开始 ${icon('arrowRight')}</a>
           </div>
           <figure class="special-hero__image">
-            <img src="${asset(placeholder)}" alt="夏日午后的小院天井，石头井口边挂着一只网兜，里面是一个绿皮西瓜，青石板上光斑晃动" width="1024" height="768" fetchpriority="high" />
+            <img src="${asset('images/stories/07.webp')}" alt="夏日午后的小院天井，石头井口边挂着一只网兜，里面是一个绿皮西瓜，青石板上光斑晃动" width="1024" height="768" fetchpriority="high" />
             <figcaption>${icon('sparkle')} 一口井的凉，一整个夏天</figcaption>
           </figure>
         </div>

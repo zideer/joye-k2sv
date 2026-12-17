@@ -57,12 +57,12 @@ const catalog = () => `
 const placeholder = 'images/placeholder.svg';
 
 const sceneGallery = [
-  { src: placeholder, label: '盛夏的阳台', note: '晾衣绳上鼓起来的被子、一盆薄荷，和从梧桐叶缝里漏下来的碎光' },
-  { src: placeholder, label: '青禾镇的天井', note: '一口一百年的井、辘轳上的麻绳，和吊在井口的西瓜' },
-  { src: placeholder, label: '室内泳池', note: '蓝色瓷砖、碎光贴在池底，池沿上一块浮板和一副橙色臂圈' },
-  { src: placeholder, label: '小区广场的幕布', note: '铁架、白幕布，和被光柱照亮的飞虫与灰尘' },
-  { src: placeholder, label: '爷爷的门框', note: '一道一道身高线，最下面那道已经发灰，是爸爸三岁时画的' },
-  { src: placeholder, label: '巷口的邮局', note: '绿色柜台、胶水味，和一排窄窄的投信口' }
+  { src: 'images/decorations/home.webp', label: '盛夏的阳台', note: '晾衣绳上鼓起来的被子、一盆薄荷，和从梧桐叶缝里漏下来的碎光' },
+  { src: 'images/stories/07.webp', label: '青禾镇的天井', note: '一口一百年的井、辘轳上的麻绳，和吊在井口的西瓜' },
+  { src: 'images/stories/13.webp', label: '室内泳池', note: '蓝色瓷砖、碎光贴在池底，池沿上一块浮板和一副橙色臂圈' },
+  { src: 'images/stories/12.webp', label: '小区广场的幕布', note: '铁架、白幕布，和被光柱照亮的飞虫与灰尘' },
+  { src: 'images/stories/17.webp', label: '爷爷的门框', note: '一道一道身高线，最下面那道已经发灰，是爸爸三岁时画的' },
+  { src: 'images/stories/16.webp', label: '巷口的邮局', note: '绿色柜台、胶水味，和一排窄窄的投信口' }
 ];
 
 const faqs = [
@@ -72,7 +72,7 @@ const faqs = [
   },
   {
     q: '为什么故事里的插图是空白的？',
-    a: '人物图片沿用了系列统一设定的角色图，故事场景插图还在陆续补画。没有画好的页面，宁可放一张注明“插图待补”的占位图，也不用不相干的图片凑数。等插图准备好，会按每一篇的画面说明逐张替换，正文与文字说明不会改动。'
+    a: '人物图片沿用系列统一设定的角色图；故事配图、章节封面、首页主视觉与豆豆专题画面都是为这一册单独生成的原创插画，按每一篇的画面说明逐张绘制，风格保持温暖的绘本水彩感。'
   },
   {
     q: '需要注册吗？会收集孩子的信息吗？',
@@ -110,7 +110,7 @@ export const aboutPage = {
             </div>
           </div>
           <figure class="about-hero__image">
-            <img src="${asset(placeholder)}" alt="盛夏清晨的阳台：晾衣绳上的被子被风吹得鼓起来，栏杆边一盆薄荷，桌上一只带水痕的搪瓷杯" width="1024" height="768" fetchpriority="high" />
+            <img src="${asset('images/decorations/home.webp')}" alt="盛夏清晨的阳台：晾衣绳上的被子被风吹得鼓起来，栏杆边一盆薄荷，桌上一只带水痕的搪瓷杯" width="1024" height="768" fetchpriority="high" />
             <figcaption>${icon('sun')} 一本巴掌大的小本子，一整个夏天。</figcaption>
           </figure>
         </div>
@@ -292,7 +292,7 @@ export const aboutPage = {
           <div>
             <h2>${site.title}</h2>
             <p>${site.english} · ${site.semester} · ${site.semesterCode}</p>
-            <p class="about-footer-card__small">本作品为原创虚构故事。人物、学校与事件均为创作，如有雷同纯属巧合。人物图片为系列统一的原创设定图，故事插图仍在逐步补齐，不使用任何已有出版物的插图或角色形象。</p>
+            <p class="about-footer-card__small">本作品为原创虚构故事。人物、学校与事件均为创作，如有雷同纯属巧合。人物图片为系列统一的原创设定图，故事插图均为原创 AI 生成画面，不使用任何已有出版物的插图或角色形象。</p>
             <span>© Joye's Golden Times 创作组</span>
           </div>
         </aside>

@@ -39,7 +39,7 @@ const hero = () => `
 
     <div class="hero__visual">
       <div class="hero__image-wrap">
-        <img src="${asset(placeholder)}" alt="盛夏清晨的阳台，佳宜穿浅黄色睡衣趴在栏杆上仰头看梧桐树，树叶间漏下碎光，晾衣绳上的被子被风吹得鼓起来" width="1792" height="1024" fetchpriority="high" />
+        <img src="${asset('images/hero/hero.webp')}" alt="盛夏清晨的阳台，佳宜穿浅黄色睡衣趴在栏杆上仰头看梧桐树，树叶间漏下碎光，晾衣绳上的被子被风吹得鼓起来" width="1792" height="1024" fetchpriority="high" />
         <span class="hero__sticker hero__sticker--top">${icon('sun')} 中班暑假</span>
         <span class="hero__sticker hero__sticker--bottom">${icon('heart')} 我五岁了</span>
       </div>
@@ -105,7 +105,7 @@ const joyeIntro = () => {
 const petFeature = () => `
   <section class="section special-feature" id="doudou">
     <div class="special-feature__banner">
-      <img src="${asset(placeholder)}" alt="夏日午后，一只白色卷毛、身上点缀橙色斑块的小泰迪狗把头搁在女孩的膝盖上，窗外是晃动的梧桐树影" width="1536" height="1024" loading="lazy" />
+      <img src="${asset('images/scenes/doudou-lap.webp')}" alt="夏日午后，一只白色卷毛、身上点缀橙色斑块的小泰迪狗把头搁在女孩的膝盖上，窗外是晃动的梧桐树影" width="1536" height="1024" loading="lazy" />
       <div class="special-feature__banner-text">
         <span class="special-feature__badge">${icon('heart')} 散落在全书的 11 篇</span>
         <h2>一只叫豆豆的小狗，也过暑假</h2>
@@ -357,7 +357,7 @@ const summerEventsFeature = () => `
     <div class="mall-feature__grid">
       <article class="mall-card">
         <figure class="mall-card__image">
-          <img src="${asset(placeholder)}" alt="室内泳池边，佳宜蹲在池沿上把水拍在脸上，水面碎光晃动，池壁是蓝色瓷砖" width="1024" height="768" loading="lazy" />
+          <img src="${asset('images/stories/13.webp')}" alt="室内泳池边，佳宜蹲在池沿上把水拍在脸上，水面碎光晃动，池壁是蓝色瓷砖" width="1024" height="768" loading="lazy" />
         </figure>
         <div class="mall-card__body">
           <span class="mall-card__label">${icon('heart')} 游泳结业</span>
@@ -368,7 +368,7 @@ const summerEventsFeature = () => `
       </article>
       <article class="mall-card">
         <figure class="mall-card__image">
-          <img src="${asset(placeholder)}" alt="夏夜小区广场，白色幕布挂在铁架上，一道光柱从观众背后射出，孩子们坐在凉席上仰头" width="1024" height="768" loading="lazy" />
+          <img src="${asset('images/stories/12.webp')}" alt="夏夜小区广场，白色幕布挂在铁架上，一道光柱从观众背后射出，孩子们坐在凉席上仰头" width="1024" height="768" loading="lazy" />
         </figure>
         <div class="mall-card__body">
           <span class="mall-card__label">${icon('star')} 露天电影</span>
@@ -391,7 +391,7 @@ const grandpaFeature = () => {
     <section class="section grandpa-feature" id="grandpa">
       <div class="grandpa-feature__grid">
         <figure class="grandpa-feature__visual">
-          <img src="${asset(placeholder)}" alt="夏末阳台的小桌上摊着一个牛皮纸封面的旧本子，一支钢笔，旁边放着一牙西瓜和一页日历" width="1024" height="768" loading="lazy" />
+          <img src="${asset('images/stories/11.webp')}" alt="夏末阳台的小桌上摊着一个牛皮纸封面的旧本子，一支钢笔，旁边放着一牙西瓜和一页日历" width="1024" height="768" loading="lazy" />
           <figcaption>${icon('leaf')} 爷爷的节气本</figcaption>
         </figure>
         <div class="grandpa-feature__copy">
@@ -414,7 +414,7 @@ const grandpaFeature = () => {
 const cultureFeature = () => {
   const items = [
     {
-      image: placeholder,
+      image: 'images/stories/07.webp',
       alt: '盛夏的小院天井，石头井口边挂着一只网兜，里面是西瓜，青石板上光斑晃动',
       kicker: '大暑',
       title: '井是老天爷给的冰箱',
@@ -422,7 +422,7 @@ const cultureFeature = () => {
       href: '#/stories/7'
     },
     {
-      image: placeholder,
+      image: 'images/stories/11.webp',
       alt: '夏末阳台的小桌上摊着旧节气本，一牙红瓤西瓜放在白瓷碟里，阳光斜照',
       kicker: '立秋',
       title: '啃掉夏天最后一口气',
@@ -430,7 +430,7 @@ const cultureFeature = () => {
       href: '#/stories/11'
     },
     {
-      image: placeholder,
+      image: 'images/stories/19.webp',
       alt: '夏夜阳台，两根竹竿搭成的小葡萄架挂着一串紫葡萄，女孩闭眼许愿，奶奶摇蒲扇',
       kicker: '七夕',
       title: '在针眼里穿过一根红线',

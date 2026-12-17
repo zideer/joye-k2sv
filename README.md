@@ -143,7 +143,7 @@ scripts/
   generate-sitemap.mjs 站点地图
   list-illustrations.mjs 插图清单生成
   capture-screenshots.mjs Playwright 截图
-public/images/         WebP 成品（hero / characters / decorations / placeholder）
+public/images/         WebP 成品（hero / characters / chapters / stories / decorations / scenes / placeholder）
 raw-images/generated/  原始 PNG（已 gitignore）
 docs/illustrations.md  20 张故事插图的画面清单与生图提示
 ```
@@ -153,10 +153,10 @@ docs/illustrations.md  20 张故事插图的画面清单与生图提示
 所有插画均为本系列单独生成的原创画面，存放在本站本地；不引用任何外部图片链接，也不使用任何已出版物的插图或角色形象。
 
 - 人物图沿用系列统一的角色设定图（发型、发卡、服装配色、随身物件）。
-- **故事插图尚未绘制**：20 篇故事的 `cover.src` 为空字符串，页面统一加载 `images/placeholder.svg`；每篇的 `cover.alt`、`cover.description` 与英文 `cover.prompt` 已写好，见 [`docs/illustrations.md`](docs/illustrations.md)。
-- 章节封面、首页专题图、专题页配图同样使用占位图，位置与尺寸已定。
+- **故事插图已全部绘制**：20 篇故事的配图位于 `images/stories/NN.webp`，每篇的 `cover.alt`、`cover.description` 与英文 `cover.prompt` 见 [`docs/illustrations.md`](docs/illustrations.md)。
+- 4 张章节封面、首页主视觉、书桌装饰图、豆豆专题与外婆天井等场景图同样已生成，原始 PNG 在 `raw-images/generated/`，运行 `npm run images` 可重新裁切输出。
 - 画面里的井口、滚水、吹风机、泳池都由大人照看；不出现孩子独自靠近深水、独自处理危险物品。
-- 补图后把 PNG 放进 `raw-images/generated/`，运行 `npm run images`，再把对应故事 `cover.src` 改为 `images/stories/NN.webp` 即可。
+- 新增故事时把 PNG 放进 `raw-images/generated/`，运行 `npm run images`，再把对应故事 `cover.src` 改为 `images/stories/NN.webp` 即可。
 
 ## 写作规范
 
@@ -198,7 +198,7 @@ K1-S1、K1-S2、K1-SV、K2-S1、K2-WV、K2-S2 与 K2-SV 已完整发布。学期
 - [x] 每篇第一人称、正文约 1000—1700 字、成长小记、写作小课堂、2 个亲子问答
 - [x] 暑假主线落位：米老师的小本子与明信片、青禾镇的井、五岁生日、台风夜、游泳结业、七夕
 - [x] 中一班固定六位小朋友，人物覆盖达到校验要求
-- [x] 故事插图留空，人物图复用系列设定图，全部本地资源
+- [x] 20 篇故事插图、章节封面、首页主视觉与专题配图均为本站原创生成，人物设定图与系列统一，全部本地资源
 - [x] 首页完整板块：hero、暑假介绍、佳宜、豆豆专题、家人、老师、同学、四章入口、20 篇入口、今日推荐、夏日事件、爷爷专题、传统文化、时间线、亲子共读理念
 - [x] 目录筛选、随机故事、今日推荐、收藏、阅读进度、字号、上一篇 / 下一篇、404
 - [x] 专项校验 `npm run validate` 全部通过；`npm run build` 成功
@@ -206,4 +206,4 @@ K1-S1、K1-S2、K1-SV、K2-S1、K2-WV、K2-S2 与 K2-SV 已完整发布。学期
 
 ## 版权
 
-本作品为原创虚构故事。人物、学校与事件均为创作，如有雷同纯属巧合。人物插画为原创 AI 生成画面，故事插图仍在补齐。© 2025 Joye's Golden Times 创作组。
+本作品为原创虚构故事。人物、学校与事件均为创作，如有雷同纯属巧合。人物插画与故事插图均为原创 AI 生成画面。© 2025 Joye's Golden Times 创作组。

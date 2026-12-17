@@ -9,20 +9,14 @@ const outputRoot = path.join(root, 'public', 'images');
 const storyIds = Array.from({ length: 20 }, (_, index) => String(index + 1).padStart(2, '0'));
 const decorations = ['home'];
 const scenes = [
-  'kindergarten-gate',
-  'balcony-books',
-  'pool',
-  'bath-doudou',
-  'rainy-window',
-  'country-road',
-  'well',
-  'grape-trellis',
-  'typhoon-night',
-  'night-market',
-  'outdoor-movie',
-  'ramp',
-  'cixiao',
-  'door-frame'
+  'doudou-bath',
+  'doudou-lap',
+  'doudou-typhoon',
+  'doudou-trip',
+  'doudou-pencil',
+  'doudou-shoes',
+  'doudou-portrait',
+  'waipo-yard'
 ];
 const characters = [
   'joye',
@@ -39,7 +33,9 @@ const characters = [
   'grandpa',
   'teacher-li',
   'li-dad',
-  'fang-ming'
+  'fang-ming',
+  'waipo',
+  'doudou'
 ];
 
 const targets = [

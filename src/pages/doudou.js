@@ -9,7 +9,7 @@ const stops = [
     id: 'bath',
     kicker: '第一站 · 洗澡',
     title: '抖水的时候，像下了一场小雨',
-    image: 'images/placeholder.svg',
+    image: 'images/scenes/doudou-bath.webp',
     alt: '夏天的浴室里，佳宜卷着袖子给浴缸里的泰迪狗搓泡沫，杨依鹿在旁边举着玩具听诊器，地上溅了一圈水',
     paragraphs: [
       '这个夏天热得有点不讲道理。中午的太阳把阳台的地砖晒得发烫，光脚踩上去要跳一下。豆豆不在阳台上，它找到了家里最凉快的地方：浴室门口那块瓷砖。它把整个身子摊开，四条腿朝四个方向伸着，下巴贴着地，舌头伸出来一小截。',
@@ -22,7 +22,7 @@ const stops = [
     id: 'trip',
     kicker: '第二站 · 出门',
     title: '四只脚像四根钉子',
-    image: 'images/placeholder.svg',
+    image: 'images/scenes/doudou-trip.webp',
     alt: '清晨的田埂边，一辆车停着，一只白色卷毛的小泰迪站在草地上不敢动，耳朵立着，远处是翻浪的稻田',
     paragraphs: [
       '六点二十，车往青禾镇开。豆豆坐在后排的箱子里，只露出一张脸。它不认识这个箱子，被抱进去的时候叫了两声，后来发现从箱子里能看见外面，就安静了，两只耳朵立着，像两面小小的旗。',
@@ -35,7 +35,7 @@ const stops = [
     id: 'typhoon',
     kicker: '第三站 · 台风夜',
     title: '抖得像上了发条的玩具',
-    image: 'images/placeholder.svg',
+    image: 'images/scenes/doudou-typhoon.webp',
     alt: '停电的夏夜，桌上一根蜡烛，墙上晃着三个影子，一只小泰迪狗趴在女孩脚边发抖，橘猫团在老人脚边',
     paragraphs: [
       '台风来的那天，天先变黄了。外婆把院子里的东西一样一样搬进屋，门闩“咔”一声落下。六点多，整个镇停电，一根蜡烛把屋子从黑里捞出来。',
@@ -48,7 +48,7 @@ const stops = [
     id: 'pencil',
     kicker: '第四站 · 画本日',
     title: '它把一支笔藏进了沙发底下',
-    image: 'images/placeholder.svg',
+    image: 'images/scenes/doudou-pencil.webp',
     alt: '客厅的地毯上摊着几本画本和彩笔，一只小泰迪狗叼着一支笔往沙发底下钻，三个小朋友围着看',
     paragraphs: [
       '暑假快结束时，杜一菲提议交换画本：你在我的本子上画一样东西，我在你的本子上画一样。佳宜画了一口井，杜一菲画了一块被风吹鼓的幕布。',
@@ -61,7 +61,7 @@ const stops = [
     id: 'shoes',
     kicker: '第五站 · 开学前夜',
     title: '一只伸进鞋子里的爪子',
-    image: 'images/placeholder.svg',
+    image: 'images/scenes/doudou-shoes.webp',
     alt: '开学前夜的房间，一双小鞋子摆在床边，一只白色卷毛的泰迪狗把一只前爪放进了鞋里，抬头看人',
     paragraphs: [
       '开学前夜，书包挂在椅背上，明天要穿的鞋摆在床边。豆豆走过来，在鞋上闻了闻，然后把一只前爪放了进去。',
@@ -149,8 +149,8 @@ export const doudouPage = {
             <a class="button button--primary" href="#/stories/4">从一场小狗的雨开始 ${icon('arrowRight')}</a>
           </div>
           <figure class="special-hero__image special-hero__image--wide">
-            <img src="${asset('images/placeholder.svg')}" alt="家中的地板上一只白色卷毛、带橙色斑块的泰迪小狗仰头看人，两条小眉毛像两个逗号" width="1536" height="1024" fetchpriority="high" />
-            <figcaption>${icon('heart')} 豆豆 · 插画待补</figcaption>
+            <img src="${asset('images/scenes/doudou-portrait.webp')}" alt="家中的地板上一只白色卷毛、带橙色斑块的泰迪小狗仰头看人，两条小眉毛像两个逗号" width="1536" height="1024" fetchpriority="high" />
+            <figcaption>${icon('heart')} 豆豆</figcaption>
           </figure>
         </div>
       </section>
@@ -158,7 +158,7 @@ export const doudouPage = {
       <div class="page-shell page-shell--narrow">
         <section class="special-intro">
           <p class="special-intro__lead">一只小狗不会说话。它用鼻子闻，用尾巴摇，用一声很细的“嗯”告诉你它想下楼；害怕的时候，它只会把尾巴夹起来，往你的腿后面缩。</p>
-          <p>这个专题把这个夏天它的事收在一起：一次把浴室下成小雨的洗澡、一趟四只脚像钉子的长途车、一个停电的台风夜、一支被藏进沙发底下的笔，还有开学前夜那只伸进鞋子里的爪子。插图还没有画好，先把文字留在这里。</p>
+          <p>这个专题把这个夏天它的事收在一起：一次把浴室下成小雨的洗澡、一趟四只脚像钉子的长途车、一个停电的台风夜、一支被藏进沙发底下的笔，还有开学前夜那只伸进鞋子里的爪子。每一站都配上了它的画面。</p>
         </section>
 
         <div class="stop-list">

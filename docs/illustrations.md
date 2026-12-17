@@ -1,12 +1,12 @@
 # K2-SV 故事插图清单
 
-20 篇故事的插图还没有画好：图片位先用 `images/placeholder.svg` 占位，每篇的 `cover.src` 为空字符串。下面的画面说明与英文提示词已经写好，补图时可以直接使用。
+20 篇故事的插图已全部生成：原始 PNG 在 `raw-images/generated/story-NN.png`，经 `npm run images` 输出为 `public/images/stories/NN.webp`，每篇的 `cover.src` 已指向对应文件。下面的画面说明与英文提示词保留作记录，重绘或新增故事时可以直接使用。
 
-补图流程：
+重新生成流程：
 
 1. 按清单生成 PNG，放进 `raw-images/generated/`，命名为 `story-NN.png`。
-2. 运行 `npm run images`，会输出 `public/images/stories/NN.webp`。
-3. 把 `src/data/stories/NN.js` 里的 `cover.src` 从 `''` 改为 `'images/stories/NN.webp'`。
+2. 运行 `npm run images`，会重新输出 `public/images/stories/NN.webp`。
+3. 确认 `src/data/stories/NN.js` 里的 `cover.src` 为 `'images/stories/NN.webp'`。
 4. 运行 `npm run validate` 与 `npm run build`，检查封面、卡片与分享图。
 
 统一风格：温暖的原创儿童绘本插画，盛夏的光线（白得发亮的阳光、葡萄架的碎光、台风的灰绿、傍晚的橘黄），低饱和的姜黄 / 草绿 / 浅蓝 / 暖棕，人物形象与人物设定图一致（佳宜：齐肩黑发、黄色星星发卡），画面中不出现任何文字、字母或水印。
