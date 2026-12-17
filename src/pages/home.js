@@ -17,7 +17,7 @@ const hero = () => `
   <section class="hero">
     <div class="hero__text">
       <p class="eyebrow"><span class="eyebrow__line"></span>星光国际幼儿园 · 中一班</p>
-      <h1 class="hero__title">你好，暑假！<br /><span class="hero__name">我是于佳宜。</span></h1>
+      <h1 class="hero__title">井里泡着西瓜，<br /><span class="hero__name">蝉声叫醒夏天。</span></h1>
       <p class="hero__subtitle">这个暑假，我是被蝉叫醒的。米老师发了一个巴掌大的小本子，让我只记三样东西：一件看见的事，一句听见的话，一个想问的问题。我去了外婆家的青禾镇，在井边等一个西瓜，五岁在葡萄架下过，还第一次把整张脸放进了水里。</p>
       <div class="hero__actions">
         <a class="button button--primary" href="#/stories/1">${icon('book')} 从暑假第一天读起</a>

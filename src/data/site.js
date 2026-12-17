@@ -15,7 +15,7 @@ export const site = {
   repoName: 'joye-k2sv',
   ageRange: '4—6 岁 · 亲子共读',
   theme: '夏天很长，我一天一天地长。',
-  motto: '你好，暑假！我是于佳宜。'
+  motto: '井里泡着西瓜，蝉声叫醒夏天。'
 };
 
 const stagePlan = [
