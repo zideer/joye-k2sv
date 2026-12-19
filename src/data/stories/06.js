@@ -2,7 +2,7 @@ export default {
   id: 6,
   title: '去青禾镇的路上',
   date: '2025-07-20',
-  age: '4 岁 11 个月',
+  age: '5 岁',
   chapter: 2,
   category: 'family',
   keywords: ['外婆家', '青禾镇', '路上', '豆豆', '白鹭'],

@@ -2,7 +2,7 @@ export default {
   id: 7,
   title: '大暑：一口井的凉',
   date: '2025-07-23',
-  age: '4 岁 11 个月',
+  age: '5 岁',
   chapter: 2,
   category: 'season',
   keywords: ['大暑', '井', '西瓜', '外婆', '等待'],

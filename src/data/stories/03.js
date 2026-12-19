@@ -2,7 +2,7 @@ export default {
   id: 3,
   title: '泳池里的第一口气',
   date: '2025-07-11',
-  age: '4 岁 11 个月',
+  age: '5 岁',
   chapter: 1,
   category: 'growth',
   keywords: ['游泳', '泳池', '李文允', '张申浦', '爸爸', '害怕'],

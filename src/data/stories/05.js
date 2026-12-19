@@ -2,7 +2,7 @@ export default {
   id: 5,
   title: '雷雨把天空画花了',
   date: '2025-07-17',
-  age: '4 岁 11 个月',
+  age: '5 岁',
   chapter: 1,
   category: 'friendship',
   keywords: ['雷雨', '闪电', '杜一菲', '害怕', '画'],

@@ -2,7 +2,7 @@ export default {
   id: 4,
   title: '豆豆洗澡，像下了一场小雨',
   date: '2025-07-14',
-  age: '4 岁 11 个月',
+  age: '5 岁',
   chapter: 1,
   category: 'pets',
   keywords: ['豆豆', '洗澡', '杨依鹿', '夏天', '照顾'],
